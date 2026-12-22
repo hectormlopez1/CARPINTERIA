@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Carpintería en Caudete | Muebles a medida</title>
+
+    <meta name="description"
+        content="Servicios de carpintería general y fabricación de muebles a medida en Caudete. Soluciones adaptadas a cada cliente.">
+
+    <meta name="keywords"
+        content="carpintería Caudete, carpintero Caudete, muebles a medida, carpintería general">
+
+    <meta name="author" content="Carpintería">
+
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:title"
+        content="Carpintería en Caudete | Muebles a medida">
+
+    <meta property="og:description"
+        content="Carpintería general y muebles personalizados en Caudete.">
+
+    <meta property="og:type" content="website">
+
+    <meta name="theme-color" content="#30251e">
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+</head>
+
+
+<body>
+
+    
+<header>
+
+    <h1>CARPINTERÍA</h1>
+
+    <button id="menu-movil" aria-label="Abrir menú"
+            aria-expanded="false">
+        ☰
+    </button>
+
+    <nav id="navegacion">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+</header>
+
+
+    <main>
+
+        <section id="inicio">
+            <h2>Carpintería y muebles a medida</h2>
+            <p>Soluciones de carpintería para tu hogar y negocio en Caudete.</p>
+            <a href="#contacto">Solicitar presupuesto</a>
+        </section>
+
+        
+        <section id="servicios" class="servicios">
+
+            <h2>Nuestros servicios</h2>
+
+                <p class="introduccion">
+                    Ofrecemos soluciones de carpintería adaptadas a las necesidades de cada cliente.
+                </p>
+
+                <div class="contenedor-servicios">
+
+                    <article class="tarjeta-servicio">
+                    <img src="img/puertas.jpg" alt="Puertas de madera">
+                    <h3>Puertas de madera</h3>
+                    <p>Fabricación, instalación y reparación de puertas.</p>
+                 </article>
+
+                 <article class="tarjeta-servicio">
+                    <img src="img/armarios.jpg" alt="Armario de madera">
+                    <h3>Armarios a medida</h3>
+                    <p>Diseño de armarios adaptados a cada espacio.</p>
+                </article>
+
+                <article class="tarjeta-servicio">
+                    <img src="img/muebles.jpg" alt="Muebles de madera">
+                    <h3>Muebles personalizados</h3>
+                    <p>Fabricación de muebles según las preferencias del cliente.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        
+        
+<section id="nosotros" class="nosotros">
+
+    <div class="nosotros-imagen">
+        <img src="img/taller.jpg" alt="Taller de carpintería">
+    </div>
+
+    <div class="nosotros-texto">
+
+        <span class="subtitulo">NUESTRA CARPINTERÍA</span>
+
+        <h2>La madera, nuestra pasión</h2>
+
+        <p>
+            Somos una empresa de carpintería situada en Caudete,
+            especializada en trabajos de carpintería general
+            y fabricación de muebles a medida.
+        </p>
+
+        <p>
+            Nuestro objetivo es ofrecer soluciones adaptadas
+            a las necesidades de cada cliente, cuidando cada
+            detalle de nuestros trabajos.
+        </p>
+
+        <a href="#contacto" class="boton-nosotros">
+            Contactar con nosotros
+        </a>
+
+    </div>
+
+</section>
+
+
+        
+<section id="trabajos" class="trabajos">
+
+    <h2>Algunos de nuestros trabajos</h2>
+
+    <p class="introduccion">
+        Descubre algunos ejemplos de trabajos de carpintería.
+    </p>
+
+    <div class="galeria">
+
+        <img src="img/trabajo1.jpg" alt="Trabajo de carpintería 1">
+
+        <img src="img/trabajo2.jpg" alt="Trabajo de carpintería 2">
+
+        <img src="img/trabajo3.jpg" alt="Trabajo de carpintería 3">
+
+        <img src="img/trabajo4.jpg" alt="Trabajo de carpintería 4">
+
+    </div>
+
+</section>
+
+
+<section id="contacto" class="contacto">
+
+    <h2>Solicita tu presupuesto</h2>
+
+    <p class="texto-contacto">
+        Cuéntanos qué necesitas y prepararemos tu solicitud.
+    </p>
+
+    <form id="formulario-presupuesto">
+
+        <div class="campo">
+            <label for="nombre">Nombre y apellidos</label>
+            <input type="text" id="nombre" required
+                   placeholder="Introduce tu nombre">
+        </div>
+
+        <div class="campo">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" required
+                   placeholder="Tu teléfono">
+        </div>
+
+        <div class="campo">
+            <label for="servicio">Tipo de trabajo</label>
+
+            <select id="servicio" required>
+                <option value="">Selecciona un servicio</option>
+                <option value="Puertas">Puertas</option>
+                <option value="Armarios a medida">Armarios a medida</option>
+                <option value="Muebles personalizados">Muebles personalizados</option>
+                <option value="Otro trabajo">Otro trabajo</option>
+            </select>
+        </div>
+
+        <div class="campo">
+            <label for="mensaje">Describe tu proyecto</label>
+            <textarea id="mensaje" rows="5" required
+                placeholder="Cuéntanos qué necesitas..."></textarea>
+        </div>
+
+        <button type="submit" class="boton-formulario">
+            Preparar solicitud
+        </button>
+
+    </form>
+
+    <div id="resultado-formulario"></div>
+
+</section>
+
+
+
+    </main>
+
+    
+<footer class="pie-pagina">
+
+    <div class="pie-contenido">
+
+        <div class="pie-columna">
+            <h3>CARPINTERÍA</h3>
+            <p>
+                Servicios de carpintería general
+                y muebles a medida.
+            </p>
+        </div>
+
+        <div class="pie-columna">
+            <h3>NAVEGACIÓN</h3>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#trabajos">Trabajos</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+
+        <div class="pie-columna">
+            <h3>UBICACIÓN</h3>
+            <p>Caudete</p>
+        </div>
+
+    </div>
+
+    <div class="pie-final">
+        <p>© 2026 Carpintería. Todos los derechos reservados.</p>
+    </div>
+
+</footer>
+
+
+    <script src="js/funciones.js"></script>
+
+</body>
+</html>

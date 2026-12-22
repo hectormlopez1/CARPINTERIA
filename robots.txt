@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://TU-DIRECCION.pages.dev/sitemap.xml
